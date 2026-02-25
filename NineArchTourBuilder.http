@@ -1,0 +1,6 @@
+@NineArchTourBuilder_HostAddress = http://localhost:5276
+
+GET {{NineArchTourBuilder_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
